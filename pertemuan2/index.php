@@ -87,12 +87,33 @@ banyak baris
 // $x -= 5;
 // echo $x;
 
+// $nama = "Farelludin Agung";
+// $nama .= " ";
+// $nama .= "Nugraha";
+// echo $nama;
 
 
 
 
+// Perbandingan
+// <, >, <=, >=, ==, !=
+// dipake saat kita membuat pengkodisian
+// var_dump(1 == "1");
+
+// identitas
+// ===, !==
+// mengecek tidak hanya nilai nya tapi juga mengecek tipe data nya
+
+// var_dump(1 === "1");
 
 
+
+// Logika
+// &&, ||, !
+//and, or, not
+
+$x = 30;
+var_dump($x < 20 || $x % 2 == 0);
 
 ?>
 
