@@ -46,15 +46,54 @@ banyak baris
 // Variable digunakan untuk menampung nilai
 // aturan variable
 // namanya tidak bolehh diawali dengan angka, tapi boleh mengandung angka
-$nama = "Farelludin Agung Nugraha";
+// $nama = "Farelludin Agung Nugraha";
 // $1nama = "Farelludin Agung Nugraha"; // ini tidak boleh
-$nama1 "Farelludin"; //ini boleh
+// $nama1 "Farelludin"; //ini boleh
 
 // tanda kutip dua lebih bagus karena kita bisa menggunakan konspe interpolasi
 //interpolsi digunakan untuk mengecek apakah didalam petik 2 ada , variable atau tidak
 
 // contoh
-echo "Hallo nama saya $nama";
+
+// $nama = "Farelludin A.N";
+// echo "Hallo nama saya $nama"; // interpolasi berhasil
+
+// echo 'Hallo nama saya $nama'; //interpolasinya ga jalan
+
+
+
+
+
+
+// Operator
+// Aritmatika
+// + - * / %
+// $x = 10;
+// $y = 20;
+
+// echo $x * $y;
+
+// penggabung string / concatenatioin /concat
+// .
+// $nama_depan = "Farelludin Agung";
+// $nama_belakang = "Nugraha";
+
+// echo $nama_depan ." ". $nama_belakang;
+
+// Assigment / penugasan
+// =, +=, -=, *=, /=, %=, .=
+
+// $x = 1;
+// $x -= 5;
+// echo $x;
+
+
+
+
+
+
+
+
 ?>
 
 <!-- 1. php didalam html -->
@@ -66,8 +105,8 @@ echo "Hallo nama saya $nama";
     <title>belajar php</title>
 </head>
 <body>
-    <h1>Hallo, selamat datang <?php echo $nama;?></h1>
-    <p><?php echo "ini adalah paragraf"; ?></p>
+    <!-- <h1>Hallo, selamat datang <?php echo $nama;?></h1>
+    <p><?php echo "ini adalah paragraf"; ?></p> -->
 
 
 
