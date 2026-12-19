@@ -83,9 +83,7 @@ banyak baris
 // Assigment / penugasan
 // =, +=, -=, *=, /=, %=, .=
 
-// $x = 1;
-// $x -= 5;
-// echo $x;
+// F
 
 // $nama = "Farelludin Agung";
 // $nama .= " ";
@@ -115,6 +113,8 @@ banyak baris
 $x = 30;
 var_dump($x < 20 || $x % 2 == 0);
 
+$nama = "Farelludin";
+
 ?>
 
 <!-- 1. php didalam html -->
@@ -126,7 +126,7 @@ var_dump($x < 20 || $x % 2 == 0);
     <title>belajar php</title>
 </head>
 <body>
-    <!-- <h1>Hallo, selamat datang <?php echo $nama;?></h1>
+    <!-- <h1>Hallo, selamat datang <?php echo "$nama";?></h1>
     <p><?php echo "ini adalah paragraf"; ?></p> -->
 
 
