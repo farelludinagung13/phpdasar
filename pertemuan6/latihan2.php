@@ -1,5 +1,5 @@
 <?php
-$mahasiswa = [["Farel", "1", "RPL", "Email"]];
+$mahasiswa = [["Farel", "353463", "few@sfs.com", "RPL"]];
 ?>
 
 <!-- kita akan menampilkan data mahasiswa menggunakan list -->
@@ -11,6 +11,13 @@ $mahasiswa = [["Farel", "1", "RPL", "Email"]];
     <title>Daftar Mahasiswa</title>
  </head>
  <body>
-    
+    <h1>Daftar Mahasiswa</h1>
+
+    <ul>
+        <li>Farel</li>
+        <li>234235</li>
+        <li>ada@fsf.com</li>
+        <li>RPL</li>
+    </ul>
  </body>
  </html>
