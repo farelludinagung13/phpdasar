@@ -69,7 +69,7 @@ $mahasiswa = [
       "nrp" => "123445",
       "email" => "sgs@fdf.fds",
       "jurusan" => "aff",
-      "gambar" => "1.jpg"
+      "gambar" => "kucing.jpg"
    ],
 
    [
@@ -77,9 +77,49 @@ $mahasiswa = [
       "nrp" => "432234",
       "email" => "ada@fdf.fds",
       "jurusan" => "bgd",
-      "gambar" => "2.jpg"
+      "gambar" => "elang.jpg"
    ],
 ];
 
 // video ke 9 menit 16
 ?>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>GET</title>
+   <style>
+      img {
+         width: 100px;
+         height: 100px;
+         object-fit: cover;
+      }
+   </style>
+</head>
+
+<body>
+   <h1>Daftar Mahasiswa</h1>
+   <!-- <?php foreach ($mahasiswa as $mhs): ?>
+      <ul>
+         <li><img src="img/<?= $mhs["gambar"] ?>" alt=""></li>
+         <li><?= $mhs["nama"] ?></li>
+         <li><?= $mhs["nrp"] ?></li>
+      </ul>
+   <?php endforeach; ?> -->
+
+
+   <?php foreach ($mahasiswa as $mhs): ?>
+      <li>
+         <a href="latihan2.php?nama=<?= $mhs["nama"] ?>&nrp=<?= $mhs["nrp"] ?>&email=<?= $mhs["email"] ?>&jurusan=<?= $mhs["jurusan"] ?>&gambar=<?= $mhs["gambar"] ?>"><?= $mhs["nama"] ?></a>
+         <!-- kita ga akan mengirimkan rquest method menggunakan url yang panjang gini, karena url punya batas char, nanti yang kita kirimkan adalah identifier misal id -->
+      </li>
+
+      <!-- methode request get adalah metode pengiriman data melalui url dan data tersebut bisa ditangkap oleh variabel superglobal $_GET -->
+
+   <?php endforeach; ?>
+</body>
+
+</html>
